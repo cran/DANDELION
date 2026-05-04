@@ -1,0 +1,10 @@
+0e4bbfb67b9f3705bb8793f7c3470098 *DESCRIPTION
+83dd83bd4d659a0add691023e48ce89c *NAMESPACE
+55872fae000507558863431cccf774f5 *R/DANDELION.R
+31680ea1b43b685ce30c09d8f78b7f9e *man/calc_pair.gene.Rd
+40a3e85b689b8c138c6390ce073cef5d *man/calc_pair.snp.Rd
+afb703696ea023a7fc06dd0fee4e31ac *man/gen_fig.Rd
+a8c02ea7256d046f5e6884edf3d902e8 *man/med_gene.Rd
+b1616eb1dea526cd542c821decd4f126 *man/nonnullPropEst.Rd
+8c9f1fa778185e0877b66f6b4d3e5a30 *man/print.dandelion_pairs.Rd
+3f416132d8b3f6d6512d834902828577 *man/print.dandelion_result.Rd
